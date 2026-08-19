@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarah & Michael's Wedding Invitation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <p class="pre-title">Together with their families</p>
+            <h1 class="couple-names">Sarah & Michael</h1>
+            <p class="invitation-text">Invite you to share in their joy and celebrate their wedding</p>
+            <div class="wedding-date">
+                <span class="day">Saturday</span>
+                <span class="date">June 15, 2025</span>
+                <span class="time">4:00 PM</span>
+            </div>
+            <a href="#rsvp" class="btn btn-primary">RSVP Now</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="arrow"></div>
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="story" id="story">
+        <div class="container">
+            <h2 class="section-title">Our Love Story</h2>
+            <div class="story-content">
+                <div class="story-image">
+                    <div class="image-placeholder">
+                        <svg viewBox="0 0 100 100" class="heart-icon">
+                            <path d="M50 88.9l-6.9-6.4C22.6 63.9 10 52.3 10 37.5 10 26.8 18.3 18.5 29 18.5c6.1 0 12 2.9 15.9 7.6l5.1 6.2 5.1-6.2c3.9-4.7 9.8-7.6 15.9-7.6 10.7 0 19 8.3 19 19 0 14.8-12.6 26.4-33.1 45l-6.9 6.4z"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="story-text">
+                    <p>It all started on a sunny afternoon at a local coffee shop. Sarah was reading her favorite book when Michael accidentally spilled his coffee near her table. What began as an awkward apology turned into hours of conversation.</p>
+                    <p>Three years, countless adventures, and one beautiful proposal later, we're excited to begin our next chapter together. Your presence would make our special day even more meaningful.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Details Section -->
+    <section class="details" id="details">
+        <div class="container">
+            <h2 class="section-title">Wedding Details</h2>
+            <div class="details-grid">
+                <div class="detail-card">
+                    <div class="detail-icon">💒</div>
+                    <h3>Ceremony</h3>
+                    <p class="detail-time">4:00 PM - 5:30 PM</p>
+                    <p class="detail-location">St. Mary's Chapel</p>
+                    <p class="detail-address">123 Garden Lane, Springfield</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">🥂</div>
+                    <h3>Reception</h3>
+                    <p class="detail-time">6:00 PM - 11:00 PM</p>
+                    <p class="detail-location">The Grand Ballroom</p>
+                    <p class="detail-address">456 Celebration Avenue, Springfield</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">👔</div>
+                    <h3>Dress Code</h3>
+                    <p class="detail-info">Formal Attire</p>
+                    <p class="detail-note">Men: Suit or Tuxedo</p>
+                    <p class="detail-note">Women: Cocktail or Evening Gown</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countdown Section -->
+    <section class="countdown-section">
+        <div class="container">
+            <h2 class="section-title">Counting Down to Forever</h2>
+            <div class="countdown" id="countdown">
+                <div class="countdown-item">
+                    <span class="countdown-number" id="days">00</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="hours">00</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="minutes">00</span>
+                    <span class="countdown-label">Minutes</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="seconds">00</span>
+                    <span class="countdown-label">Seconds</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RSVP Section -->
+    <section class="rsvp" id="rsvp">
+        <div class="container">
+            <h2 class="section-title">RSVP</h2>
+            <p class="rsvp-subtitle">Please respond by May 15, 2025</p>
+            <form class="rsvp-form" id="rsvpForm">
+                <div class="form-group">
+                    <label for="name">Full Name(s)</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required placeholder="your@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="guests">Number of Guests</label>
+                    <select id="guests" name="guests" required>
+                        <option value="">Select number of guests</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="attendance">Will you attend?</label>
+                    <div class="radio-group">
+                        <label class="radio-option">
+                            <input type="radio" name="attendance" value="yes" required>
+                            <span>Joyfully Accepts</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="attendance" value="no" required>
+                            <span>Regretfully Declines</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message to the Couple (Optional)</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Write your wishes..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Send RSVP</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <h3 class="footer-names">Sarah & Michael</h3>
+                <p class="footer-date">June 15, 2025</p>
+                <p class="footer-hashtag">#SarahAndMichael2025</p>
+                <div class="social-share">
+                    <p>Share with friends:</p>
+                    <div class="share-buttons">
+                        <button class="share-btn" onclick="shareOnFacebook()">📘</button>
+                        <button class="share-btn" onclick="shareOnTwitter()">🐦</button>
+                        <button class="share-btn" onclick="shareOnWhatsApp()">💬</button>
+                        <button class="share-btn" onclick="copyLink()">🔗</button>
+                    </div>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2025 Sarah & Michael's Wedding. Made with love.</p>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <div class="modal-icon">✓</div>
+            <h3>Thank You!</h3>
+            <p>Your RSVP has been received. We can't wait to celebrate with you!</p>
+            <button class="btn btn-secondary" onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
